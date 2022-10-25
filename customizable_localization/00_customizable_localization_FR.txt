@@ -73963,6 +73963,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_ms_FR
 		trigger = { tag = FRI }
 	}
@@ -74001,6 +74029,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -75783,6 +75815,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -76015,8 +76051,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_ms_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_ms_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_ms_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_ms_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_ms_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -77890,6 +77942,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fs_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fs_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fs_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fs_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fs_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fs_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fs_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fs_FR
 		trigger = { tag = FRI }
 	}
@@ -77928,6 +78008,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -79710,6 +79794,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -79942,8 +80030,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fs_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fs_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fs_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fs_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fs_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -81817,6 +81921,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_mp_FR
 		trigger = { tag = FRI }
 	}
@@ -81855,6 +81987,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -83637,6 +83773,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -83869,8 +84009,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_mp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_mp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_mp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_mp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_mp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -85744,6 +85900,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fp_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fp_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fp_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fp_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fp_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fp_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fp_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fp_FR
 		trigger = { tag = FRI }
 	}
@@ -85782,6 +85966,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -87564,6 +87752,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -87796,8 +87988,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -89674,6 +89882,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_ms_FR
 		trigger = { tag = FRI }
 	}
@@ -89712,6 +89948,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -91494,6 +91734,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -91726,8 +91970,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_ms_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_ms_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_ms_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_ms_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_ms_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -93601,6 +93861,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fs_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fs_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fs_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fs_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fs_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fs_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fs_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fs_FR
 		trigger = { tag = FRI }
 	}
@@ -93639,6 +93927,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -95421,6 +95713,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -95653,8 +95949,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fs_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fs_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fs_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fs_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fs_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -97528,6 +97840,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_mp_FR
 		trigger = { tag = FRI }
 	}
@@ -97566,6 +97906,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -99348,6 +99692,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -99580,8 +99928,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_mp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_mp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_mp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_mp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_mp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -101455,6 +101819,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fp_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fp_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fp_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fp_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fp_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fp_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fp_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fp_FR
 		trigger = { tag = FRI }
 	}
@@ -101493,6 +101885,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -103275,6 +103671,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -103507,8 +103907,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -105385,6 +105801,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_ms_FR
 		trigger = { tag = FRI }
 	}
@@ -105423,6 +105867,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -107205,6 +107653,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -107437,8 +107889,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_ms_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_ms_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_ms_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_ms_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_ms_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -109312,6 +109780,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fs_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fs_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fs_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fs_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fs_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fs_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fs_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fs_FR
 		trigger = { tag = FRI }
 	}
@@ -109350,6 +109846,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -111132,6 +111632,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -111364,8 +111868,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fs_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fs_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fs_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fs_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fs_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -113239,6 +113759,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_mp_FR
 		trigger = { tag = FRI }
 	}
@@ -113277,6 +113825,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -115059,6 +115611,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -115291,8 +115847,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_mp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_mp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_mp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_mp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_mp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -117166,6 +117738,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fp_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fp_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fp_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fp_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fp_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fp_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fp_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fp_FR
 		trigger = { tag = FRI }
 	}
@@ -117204,6 +117804,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -118986,6 +119590,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -119218,8 +119826,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -121095,6 +121719,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_ms_FR
 		trigger = { tag = FRI }
 	}
@@ -121133,6 +121785,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -122915,6 +123571,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -123147,8 +123807,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_ms_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_ms_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_ms_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_ms_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_ms_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -125022,6 +125698,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fs_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fs_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fs_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fs_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fs_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fs_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fs_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fs_FR
 		trigger = { tag = FRI }
 	}
@@ -125060,6 +125764,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_s_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_s_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -126842,6 +127550,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_s_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -127074,8 +127786,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fs_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fs_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fs_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fs_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fs_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_s_FR
@@ -128949,6 +129677,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_m_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_m_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_m_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_m_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_m_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_m_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_m_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_mp_FR
 		trigger = { tag = FRI }
 	}
@@ -128987,6 +129743,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -130769,6 +131529,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -131001,8 +131765,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_mp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_mp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_mp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_mp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_mp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
@@ -132876,6 +133656,34 @@ defined_text = {
 		trigger = { tag = FRA }
 	}
 	text = {
+		localisation_key = string_BFR_ADJ_fp_FR
+		trigger = { tag = BFR }
+	}
+	text = {
+		localisation_key = string_FSR_ADJ_fp_FR
+		trigger = { tag = FSR }
+	}
+	text = {
+		localisation_key = string_FSE_ADJ_fp_FR
+		trigger = { tag = FSE }
+	}
+	text = {
+		localisation_key = string_NPF_ADJ_fp_FR
+		trigger = { tag = NPF }
+	}
+	text = {
+		localisation_key = string_OFR_ADJ_fp_FR
+		trigger = { tag = OFR }
+	}
+	text = {
+		localisation_key = string_RVF_ADJ_fp_FR
+		trigger = { tag = RVF }
+	}
+	text = {
+		localisation_key = string_TFR_ADJ_fp_FR
+		trigger = { tag = TFR }
+	}
+	text = {
 		localisation_key = string_FRI_ADJ_fp_FR
 		trigger = { tag = FRI }
 	}
@@ -132914,6 +133722,10 @@ defined_text = {
 	text = {
 		localisation_key = string_GBR_ADJ_p_FR
 		trigger = { tag = GBR }
+	}
+	text = {
+		localisation_key = string_UNK_ADJ_p_FR
+		trigger = { tag = UNK }
 	}
 	text = {
 		localisation_key = string_GDW_ADJ_FR
@@ -134696,6 +135508,10 @@ defined_text = {
 		trigger = { tag = RUS }
 	}
 	text = {
+		localisation_key = string_TZR_ADJ_p_FR
+		trigger = { tag = TZR }
+	}
+	text = {
 		localisation_key = string_RTT_ADJ_FR
 		trigger = { tag = RTT }
 	}
@@ -134928,8 +135744,24 @@ defined_text = {
 		trigger = { tag = SOS }
 	}
 	text = {
+		localisation_key = string_BBS_ADJ_fp_FR
+		trigger = { tag = BBS }
+	}
+	text = {
+		localisation_key = string_BSP_ADJ_fp_FR
+		trigger = { tag = BSP }
+	}
+	text = {
+		localisation_key = string_CSP_ADJ_fp_FR
+		trigger = { tag = CSP }
+	}
+	text = {
 		localisation_key = string_SPA_ADJ_fp_FR
 		trigger = { tag = SPA }
+	}
+	text = {
+		localisation_key = string_SPB_ADJ_fp_FR
+		trigger = { tag = SPB }
 	}
 	text = {
 		localisation_key = string_SPI_ADJ_p_FR
